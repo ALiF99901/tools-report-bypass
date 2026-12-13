@@ -1,1 +1,19 @@
-
+{
+  "expiry_data": {
+    "expired_date": "2027-12-31",
+    "grace_period_days": 7,
+    "message": "License expired"
+  },
+  "registered_bots": [
+    {
+      "bot_id": "8987391518",
+      "status": "active",
+      "expired_date": "2027-12-31"
+    },
+    {
+      "bot_id": "987654321",
+      "status": "inactive",
+      "expired_date": "2026-12-31"
+    }
+  ]
+}
